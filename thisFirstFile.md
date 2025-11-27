@@ -1,1 +1,19 @@
 this is the first file 
+
+I want to make something in react, which is interactive
+So what I really want to divide the area in three sides vertically and than into layers like layer, one layer two, and let's just name them like 12 and three section would be section 1 section 2 in section 33 vertical sections
+So for section one which would be from left to right section 1
+It would have contained features like whom at the bottom settings. Yeah, the first feature would be home. The second would be version. The third would be server. The fourth would be explore. The fifth would be news and the sixth would be store. All of them would be in the same template at the bottom. There would be a setting, which would give a generous setting for launch like name, profile blah blah volume template, black and white. That's like
+Now in the middle section, there would be a person who would be a Minecraft character, Steve, which popular known as it would be in 3-D and what I want is when is scroll the mouse downside, it would animate like it would be upside and his arm raise his skin should grow like that, just that m for the first.
+Now coming to the third section, there would be two stuff like at the top. Most there would be login or user profile in a short like if there is no login. It would say login. If there is login then it will show Edward and upper profile picture that's all and at the bottom of it in the same template, there would be a friend section in which friends would be listed like start from the bottom to 1/3 of that section
+Also, I want some never at the bottom of the middle and half part of the left and right sections
+Now one of the most important stuff, what you have to know is like all the sections which I have told you like the left and right and the bar one login, they would be on the layer one the layer which is inside at the back of the layer one would be the 3-D character world, which would be interactive
+Like I told you in the middle section section 2, there would be a character named Steve 3-D animated. When a scroll it should interact and I want its world to be in layer. Two and layer contain all that features.
+So what I am trying to build is I want to be fully interactive an animated and at a peak level of web designing I want it later to convert to the launcher, which I'll do myself, but you have to remember like what I'm trying to do right now
+So let me describe you a bit like at the back I want mountains. I won't be. I want flowers, apples, sun, rising, and falling like Day cycle in every time interval that would change the whole template of the screen like light and dark and X in hand and some words which a person can click over there to it gain some diamonds and all or golden hole like the website would have a game in itself and some like clicking on bees would open a simple template. Click with different type of game and there would be a dog
+The wolf should be interactive and I should move wherever the cursor is going, and if we tap on it, it would show a different time of two type of animation person feel like interactive and even like there would be a bone somewhere and we can just put it, throw it anywhere, the dog will r grab the bone seat and the moon would be gone then also like missing and if you fit that bone directly to the wolf, he would be happy and just some hearts heart.
+(feature which I want to add as the Wolf will speak the character or the user name like like Edward Yash or a map or anything which is the login character name which he has kept like Zorro's or Adam anything anything
+)
+Yeah, I want it to be fully interactive. I want the 3-D person to be interactive enough like if I click when shirts or it would just get dirty, make that his clothes very grass, moving over here and there clouds moving after the updates we can do much more stuff. Let's keep simple version one.
+
+this is the app idea 
